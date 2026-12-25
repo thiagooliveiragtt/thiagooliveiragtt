@@ -1,6 +1,6 @@
 ## Long and prosperous life 🖖
 ## 💫 About Me
-Programador Web Front-End Júnior | JavaScript - HTML - CSS. Fundador da [StartUp Guyp Turismo | Travel Tech](https://www.instagram.com/guypturismo/). 
+🔭 Programador Web Front-End Júnior | JavaScript - HTML - CSS. Fundador da [StartUp Guyp Turismo | Travel Tech](https://www.instagram.com/guypturismo/)📚
 ## 🛠️ Tech Stack
 
 ### Languages
