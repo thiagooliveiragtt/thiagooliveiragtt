@@ -13,7 +13,8 @@
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=thiagooliveiragtt&hide=html,css&langs_count=8&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&text_color=fff&title_color=58a6ff&icon_color=58a6ff)
 
 ## 📫 Let's Connect
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thiagooliveiragt/)
-[![Instagram](https://img.shields.io/badge/Instagram-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.instagram.com/thiagooliveiragt/)
 
-[![Banner TAO - Pessoal](https://img.icons8.com/fluency/25/github.png)](https://thiagooliveiragtt.github.io/personal/)
+
+[![Linkedin](https://img.icons8.com/fluency/25/linkedin.png)](https://www.linkedin.com/in/thiagooliveiragt/)
+[![Instagram](https://img.icons8.com/fluency/25/instagram-new.png)](https://www.instagram.com/thiagooliveiragt/)
+[![Página WEB - Thi@go Oliv&ira](https://img.icons8.com/fluency/25/github.png)](https://thiagooliveiragtt.github.io/personal/)
