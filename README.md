@@ -15,3 +15,5 @@
 ## 📫 Let's Connect
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thiagooliveiragt/)
 [![Instagram](https://img.shields.io/badge/Instagram-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.instagram.com/thiagooliveiragt/)
+
+[![Banner TAO - Pessoal](https://img.icons8.com/fluency/25/github.png)](https://thiagooliveiragtt.github.io/personal/)
